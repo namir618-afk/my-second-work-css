@@ -1,0 +1,44 @@
+/* Type Selector */
+/* Apply same text color (blue) to all room names */
+h2 {
+  color: blue;
+}
+
+/* Class Selector */
+/* Use class selector to make Bedroom background light blue */
+.bedroom {
+  background-color: lightblue;
+}
+
+/* ID Selector */
+/* Make Kitchen text color orange */
+#kitchen {
+  color: orange;
+}
+
+/* Child Selector */
+/* Color only direct child elements inside the House container */
+#house > div {
+  background-color: lightgray;
+  border: 2px solid black;
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* Adjacent Sibling Selector */
+/* Select the room that comes right after the Living Room */
+#living-room + #kitchen {
+  background-color: green;
+}
+
+/* General Sibling Selector */
+/* Select all rooms that come after the Kitchen */
+#kitchen ~ .room {
+  background-color: lightpink;
+}
+
+/* Extra styling for Bathroom (optional for neatness) */
+.bathroom {
+  font-style: italic;
+}
